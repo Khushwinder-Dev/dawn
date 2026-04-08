@@ -1,0 +1,47 @@
+{
+  "article": [],
+  "blog": [],
+  "brand": [],
+  "collection": [],
+  "company": [],
+  "company_location": [],
+  "location": [],
+  "market": [],
+  "order": [],
+  "page": [],
+  "product": [
+    {
+      "key": "variant_color_2",
+      "namespace": "custom",
+      "name": "variant color 2",
+      "description": "variant color 2",
+      "type": {
+        "name": "color",
+        "category": "COLOR"
+      }
+    },
+    {
+      "key": "variant_color_1",
+      "namespace": "custom",
+      "name": "variant color 1",
+      "description": "variant color 1",
+      "type": {
+        "name": "color",
+        "category": "COLOR"
+      }
+    }
+  ],
+  "variant": [
+    {
+      "key": "color_code",
+      "namespace": "custom",
+      "name": "Color Code",
+      "description": "color code",
+      "type": {
+        "name": "color",
+        "category": "COLOR"
+      }
+    }
+  ],
+  "shop": []
+}
