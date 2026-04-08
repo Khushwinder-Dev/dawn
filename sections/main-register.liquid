@@ -23,11 +23,11 @@
       {%- if settings.logo != blank -%}
         <img src="{{ settings.logo | image_url: width: 300 }}" alt="{{ shop.name }}">
       {%- else -%}
-        <span class="h2">{{ shop.name }}</span>
+        <span class="text-white">{{ shop.name }}</span>
       {%- endif -%}
     </div>
 
-    <h2 class="auth-title">Login/Register</h2>
+    <h2 class="auth-title text-white">Login/Register</h2>
 
     <div class="customer register section-{{ section.id }}-padding">
       <svg style="display: none">
